@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Göbel;İrem;Ongun;Av.;
+FN:Av. İrem Ongun GÖBEL
+TITLE:Avukat
+TEL;TYPE=CELL,VOICE:+905055415997
+EMAIL;TYPE=INTERNET,PREF:i.ongun@hotmail.com
+item1.EMAIL;TYPE=INTERNET:iremongun.gobel@hs02.kep.tr
+item1.X-ABLabel:KEP
+ADR;TYPE=WORK:;;Örtülüpınar Mah. Hoca Ahmet Yesevi Cad. Ürgüp Apt. No: 4/4;Merkez;Sivas;58030;Türkiye
+URL:https://iremongungobel.av.tr
+END:VCARD

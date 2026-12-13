@@ -3,25 +3,124 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sayfa bulunamadı · Av. İrem Ongun GÖBEL</title>
+<title>Sayfa bulunamadı · Page not found · Av. İrem Ongun GÖBEL</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/fonts.css">
 <style>
-@font-face{font-family:'Michroma';font-weight:400;font-display:swap;src:url(/assets/fonts/michroma-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Michroma';font-weight:400;font-display:swap;src:url(/assets/fonts/michroma-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+0100-02BA}
-@font-face{font-family:'Plus Jakarta Sans';font-weight:400;font-display:swap;src:url(/assets/fonts/plus-jakarta-sans-latin-400-normal.woff2) format('woff2')}
-body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#111113;color:#fff;font-family:'Plus Jakarta Sans',system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
-h1{font-family:'Michroma',sans-serif;font-weight:400;font-size:22px;letter-spacing:.05em;margin:0 0 12px}
-p{margin:0 0 28px;color:rgba(255,255,255,.75)}
-a{display:inline-block;padding:14px 26px;border-radius:12px;background:#fff;color:#0B0B0C;text-decoration:none;font-weight:600}
-.cizgi{width:48px;height:3px;background:#9A3445;margin:0 auto 24px;border-radius:2px}
+:root{--bg:#111113;--surface:#17171A;--ivory:#EDE8DF;--muted:#A39F97;--line:#2B2B30;--accent:#A23A4B;--accent-l:#C25569;
+--sans:'Google Sans',system-ui,-apple-system,'Segoe UI',sans-serif;--sign:'Michroma',sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ivory);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1200px;margin:0 auto;padding:0 44px}
+.amblem{display:inline-block;background:currentColor;-webkit-mask:url(/assets/amblem.svg) center/contain no-repeat;mask:url(/assets/amblem.svg) center/contain no-repeat}
+.ic{--sw:1.35;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:var(--sw);stroke-linecap:round;stroke-linejoin:round;flex:none}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:88px}
+.brand{display:flex;align-items:center;gap:18px;color:var(--ivory);text-decoration:none}
+.brand .amblem{width:46px;height:41px}
+.brand .div{width:1px;height:38px;background:#4A4A50}
+.brand strong{font-family:var(--sign);font-weight:400;font-size:14.5px;letter-spacing:.07em}
+nav{display:flex;gap:36px}
+nav a{color:var(--muted);text-decoration:none;font-size:13px;font-weight:500;letter-spacing:.16em;text-transform:uppercase}
+.hero{padding:88px 0 104px}
+.hero .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:96px;align-items:center}
+.mat{background:var(--ivory);padding:16px;position:relative}
+.mat::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--accent);z-index:-1}
+.mat .inner{background:#fff}
+.mat img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;object-position:center bottom}
+h1{font-family:var(--sign);font-weight:400;font-size:50px;line-height:1.22;letter-spacing:.04em;margin:0}
+h1 small{display:block;font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.3em;color:var(--accent-l);margin-bottom:18px}
+.hair{display:flex;align-items:center;gap:12px;margin:40px 0 8px}
+.hair span{height:1px;flex:1;background:var(--line)}
+.hair i{width:6px;height:6px;transform:rotate(45deg);border:1px solid var(--accent)}
+dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
+dl div{border-bottom:1px solid var(--line);padding:18px 0}
+dt{font-size:11.5px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+dd{margin:6px 0 0;font-size:20px;font-weight:400;line-height:1.4}
+h2{font-family:var(--sign);font-weight:400;font-size:30px;line-height:1.25;letter-spacing:.05em;text-transform:uppercase;margin:0}
+h2::after{content:"";display:block;width:44px;height:2px;background:var(--accent);margin-top:22px}
+section.alanlar{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:100px 0}
+.shead{margin-bottom:50px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.tile{background:var(--surface);padding:38px 30px 34px;min-height:206px;display:flex;flex-direction:column;justify-content:space-between;gap:30px;position:relative}
+.tile::before{content:"";position:absolute;left:0;top:0;width:34px;height:2px;background:var(--accent)}
+.tile .ic{--sw:1.2;width:40px;height:40px;color:var(--accent-l)}
+.tile .ad{font-size:18px;font-weight:500;line-height:1.35;letter-spacing:.005em}
+.tile.not{grid-column:span 2;flex-direction:row;justify-content:flex-start;align-items:center;gap:28px;background:#141417}
+.tile.not::before{display:none}
+.tile.not .amblem{width:52px;height:47px;color:#5A5A61}
+.tile.not .amblem{flex:none}
+.tile.not p{margin:0;font-size:15.5px;line-height:1.6;color:var(--muted);max-width:420px}
+/* simge görünümleri */
+.tile .ic{transition:color .3s ease,filter .3s ease;filter:drop-shadow(0 0 0 rgba(240,48,79,0)) drop-shadow(0 0 0 rgba(240,48,79,0)) drop-shadow(0 0 0 rgba(240,48,79,0)) drop-shadow(0 0 0 rgba(240,48,79,0))}
+.tile.on .ic{color:#FFE4E9;filter:drop-shadow(0 0 1.5px #FF5A75) drop-shadow(0 0 4px #F0304F) drop-shadow(0 0 12px rgba(240,48,79,.75)) drop-shadow(0 0 26px rgba(240,48,79,.35))}
+@media (hover:hover){.tile:not(.not):hover .ic{color:#FFE4E9;filter:drop-shadow(0 0 1.5px #FF5A75) drop-shadow(0 0 4px #F0304F) drop-shadow(0 0 12px rgba(240,48,79,.75)) drop-shadow(0 0 26px rgba(240,48,79,.35))}}
+section.iletisim{padding:100px 0 110px}
+.ic-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:start}
+.addr{font-size:24px;font-weight:400;line-height:1.5;margin:36px 0 0}
+.lines div{border-top:1px solid var(--line);padding:18px 0}
+.lines div:last-child{border-bottom:1px solid var(--line)}
+.lines h3{margin:0 0 4px;font-size:11.5px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.lab{display:flex;align-items:center;gap:10px}
+.lic{--sw:1.6;width:15px;height:15px;color:var(--accent-l)}
+.lines p{margin:0;font-size:19px;font-weight:500}
+.lines a{color:var(--ivory);text-decoration:none}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:40px;padding:28px 44px}
+footer p{margin:0}
+@media (min-width:901px){footer p:first-child{white-space:nowrap}}
+@media (max-width:1100px){.grid{grid-template-columns:repeat(3,1fr)}.tile.not{grid-column:span 1;flex-direction:column;align-items:flex-start}}
+@media (max-width:900px){.hero .wrap,.ic-wrap,dl{grid-template-columns:1fr}.hero .wrap{gap:56px}h1{font-size:34px}nav{display:none}
+.grid{grid-template-columns:1fr 1fr}.tile{min-height:170px;padding:28px 22px}.tile.not{grid-column:span 2;flex-direction:row;align-items:center}footer .wrap{flex-direction:column;gap:10px}}
+@media (max-width:420px){.wrap{padding:0 22px}footer .wrap{padding:24px 22px}.brand strong{font-size:12px}h1{font-size:30px}h2{font-size:21px}
+.addr{font-size:21px}.tile{padding:24px 18px;gap:22px}.tile .ad{font-size:15px}.tile .ic{width:34px;height:34px}}
+
+/* Fotoğraf: hale ve madalyon (C) */
+.hero{overflow-x:clip}
+.mat{background:none;padding:0}
+.mat::before{inset:-70px;border:0;border-radius:50%;background:radial-gradient(closest-side,rgba(194,85,105,.5),rgba(194,85,105,0) 100%);z-index:-1}
+.mat .inner{border-radius:28px;overflow:hidden;outline:1px solid rgba(237,232,223,.28);outline-offset:8px}
+.madalyon{display:grid;place-items:center;position:absolute;left:-30px;bottom:-30px;width:92px;height:92px;border-radius:50%;background:var(--bg);border:1px solid var(--accent);box-shadow:0 0 0 6px var(--bg),0 0 22px rgba(240,48,79,.25)}
+.madalyon .amblem{width:54px;height:48px;color:var(--ivory)}
+@media (max-width:420px){.madalyon{left:-12px;bottom:-24px;width:76px;height:76px}.madalyon .amblem{width:44px;height:39px}}
+.hr{display:flex;align-items:center;gap:34px}
+.dil{display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:600;letter-spacing:.14em}
+.dil a{color:var(--muted);text-decoration:none;padding:4px 2px}
+.dil a[aria-current]{color:var(--ivory);border-bottom:1px solid var(--accent)}
+.dil span{width:1px;height:14px;background:#4A4A50}
+.rehber{display:flex;align-items:center;gap:26px;margin-top:30px}
+.btn{flex:none;white-space:nowrap;display:inline-flex;align-items:center;gap:12px;border:1px solid var(--accent);color:var(--ivory);text-decoration:none;padding:14px 22px;font-size:15px;font-weight:500;letter-spacing:.02em;transition:background .25s,box-shadow .25s}
+.btn .ic{--sw:1.5;width:19px;height:19px;color:var(--accent-l)}
+@media (hover:hover){.btn:hover{background:rgba(162,58,75,.14);box-shadow:0 0 18px rgba(240,48,79,.25)}}
+.qrk{display:flex;align-items:center;gap:18px}
+.qrk .kutu{background:var(--ivory);padding:13px;flex:none}
+.qr{display:block;width:112px;height:112px;shape-rendering:crispEdges}
+.qrk p{margin:0;max-width:190px;font-size:13px;line-height:1.5;color:var(--muted)}
+footer a{color:var(--muted)}
+footer .yasal{display:block;margin-top:6px}
+.gizlilik{padding:90px 0 110px}
+.gizlilik .ic-in{max-width:780px}
+.gizlilik h2{margin-bottom:44px}
+.gizlilik p{margin:0 0 20px;font-size:17px;line-height:1.75;color:#D8D3CA}
+.gizlilik strong{color:var(--ivory);font-weight:600}
+.gizlilik .tarih{margin-top:34px;font-size:14px;color:var(--muted)}
+@media (max-width:1100px){.rehber{flex-wrap:wrap}}
+@media (max-width:900px){.qrk{display:none}.dil{font-size:12px}}
+@media (max-width:420px){.btn{width:100%;justify-content:center}.gizlilik p{font-size:16px}}
+
+.yok{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:40px 22px;box-sizing:border-box}
+.yok .amblem{width:64px;height:57px;color:var(--ivory);margin-bottom:28px}
+.yok h2::after{margin:22px auto 0}
+.yok p{margin:24px 0 0;color:var(--muted)}
+.yok .btn{margin-top:30px}
 </style>
 </head>
 <body>
-<main>
-<div class="cizgi"></div>
-<h1>SAYFA BULUNAMADI</h1>
-<p>Aradığınız sayfa bu sitede yer almıyor.</p>
-<a href="/">Ana sayfaya dön</a>
-</main>
+<main class="yok"><div>
+<span class="amblem" aria-hidden="true"></span>
+<h2>Sayfa bulunamadı</h2>
+<p>Aradığınız sayfa bu sitede yer almıyor.<br><span lang="en">The page you are looking for does not exist.</span></p>
+<a class="btn" href="/">Ana sayfa · Home</a>
+</div></main>
 </body>
 </html>

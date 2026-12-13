@@ -1,5 +1,10 @@
 # iremongungobel.av.tr
 
-Av. İrem Ongun GÖBEL — tanıtım sitesi. GitHub Pages ile yayınlanır; `main` dalına gelen her değişiklik birkaç dakika içinde siteye yansır.
+Av. İrem Ongun GÖBEL — tanıtım sitesi (GitHub Pages).
 
-İçerik, TBB Reklam Yasağı Yönetmeliği m. 7/d'de sayılan bilgilerle sınırlıdır.
+- `index.html` Türkçe ana sayfa, `en/` İngilizce sürüm
+- `kvkk.html`, `en/privacy.html` kişisel veriler ve gizlilik açıklaması
+- `irem-ongun-gobel.vcf` "Rehbere ekle" kartvizit dosyası
+- Yazı tipleri ve görseller `assets/` altında, dış kaynak yok; çerez yok.
+
+İçerik TBB Reklam Yasağı Yönetmeliği m. 7/d'de sayılan bilgilerle sınırlıdır.
